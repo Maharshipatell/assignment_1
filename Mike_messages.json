@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2025-10-26T16:24:53.495419Z",
+    "type": "session_key_received",
+    "from": "Mia",
+    "to": "Mike",
+    "ciphertext": "avxjaSmzAJVxAcKBmf6YVFqLuma7/kuKv/h1sPvlkrsTYboJvvo8G6KNjjmrY8MEYuwFBr1hu27xsVFg1tUtQU/9M8VHvDStMbuAMe7Kicx2zQrD9tQ15lGVvM5hvhYv6lyrRU9UG0+q12v0xuqekOSKkHZbt8HC+5LtyzoGMu96unVbAkWH5EPBuQi+/vUAQGWpTMiHhOLkh3o0Qu6PTtZqQYyDMkqSSxygv9zDyGh5Q5AKd8gFOoTGhUPTHKYpL6jQ65LjtXd0T0kzUAvybA5AOheJTAn+FdX5uWw5j2iLIRV/NMC14wYSODfTyCUCRpATVss1sOs+XFGeKmGtNw==",
+    "plaintext": "<session key stored>"
+  },
+  {
+    "timestamp": "2025-10-26T16:25:08.191666Z",
+    "type": "message_received",
+    "from": "Mia",
+    "to": "Mike",
+    "ciphertext": "BqPnmSLmsO8P4SpYpus6sG3zKfPooPAdlpZKiOASK8Hr0f99ikc=",
+    "plaintext": "Hey Buddy!"
+  }
+]
